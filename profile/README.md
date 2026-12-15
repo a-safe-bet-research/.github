@@ -19,7 +19,7 @@ Historical materials remain on the original OSF projects: [A Safe Bet](https://o
 | Repository | Study | Status |
 |---|---|---|
 | `common` | Shared programme materials: data dictionary, framework design, ethics and governance, conventions | active |
-| `framework` | Evidence review, responsible gambling tool taxonomy and intervention framework | under revision |
+| `framework` | Evidence review, responsible gambling tool taxonomy and intervention framework | published, *International Gambling Studies* (2026), [doi:10.1080/14459795.2026.2771415](https://doi.org/10.1080/14459795.2026.2771415) |
 | `poc` | Proof-of-concept evaluation on SunVegas UK | in preparation |
 | `template-study` | Starter structure for new study repositories | template |
 
